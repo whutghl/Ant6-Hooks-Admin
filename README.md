@@ -1,10 +1,8 @@
-# Hooks-Admin 🚀
+# Ant-Hooks-Admin 🚀
 
 ### 介绍 📖
 
-🚀🚀🚀 Hooks Admin，基于 React18、React-Router v6、React-Hooks、Redux && Redux-Toolkit、TypeScript、Vite2、Ant-Design 开源的一套后台管理框架。
-
-🌈 Redux-Toolkit 版本请切换到 Redux-Toolkit 分支上
+🚀🚀🚀 Ant-Hooks-Admin，由原Hooks-Admin 项目[https://pro.spicyboy.cn] Fork，升级了Vite Ant-Design 本项目基于 React19、React-Router V7、React-Hooks、Redux、TypeScript、Vite2、Ant-Design 开源的一套后台管理框架。🚀
 
 ### 项目相关文档 📚
 
@@ -13,7 +11,6 @@
 ### Pro 付费版本 🔥
 
 - 有需要请加底部微信了解、购买
-
 - Link：https://pro.spicyboy.cn
 
 ### 一、在线预览地址 👀
@@ -23,7 +20,6 @@
 ### 二、Git 仓库地址 (欢迎 Star⭐)
 
 - Gitee：https://gitee.com/HalseySpicy/Hooks-Admin
-
 - GitHub：https://github.com/HalseySpicy/Hooks-Admin
 
 ### 三、🔨🔨🔨 项目功能
@@ -169,9 +165,10 @@ Hooks-Admin
 - 本地开发推荐使用 Chrome 最新版浏览器 [Download](https://www.google.com/intl/zh-CN/chrome/)。
 - 生产环境支持现代浏览器，不在支持 IE 浏览器，更多浏览器可以查看 [Can I Use Es Module](https://caniuse.com/?search=ESModule)。
 
+
 | ![IE](https://i.imgtg.com/2023/04/11/8z7ot.png) | ![Edge](https://i.imgtg.com/2023/04/11/8zr3p.png) | ![Firefox](https://i.imgtg.com/2023/04/11/8zKiU.png) | ![Chrome](https://i.imgtg.com/2023/04/11/8zNrx.png) | ![Safari](https://i.imgtg.com/2023/04/11/8zeGj.png) |
 | :---------------------------------------------: | :-----------------------------------------------: | :--------------------------------------------------: | :-------------------------------------------------: | :-------------------------------------------------: |
-|                   not support                   |                  last 2 versions                  |                   last 2 versions                    |                   last 2 versions                   |                   last 2 versions                   |
+|                   not support                   |                  last 2 versions                  |                   last 2 versions                   |                   last 2 versions                   |                   last 2 versions                   |
 
 ### 八、项目后台接口 🧩
 
@@ -184,6 +181,7 @@ Hooks-Admin
 
 微信群已超过 200 人，需要加我好友，拉大家进群 🤪
 
+
 |                           微信二维码                           |
 | :------------------------------------------------------------: |
 | <img src="https://i.imgtg.com/2023/01/16/QRbJL.png" width=170> |
@@ -194,6 +192,7 @@ Hooks-Admin
 
 - Star、Fork、Watch 一键三连 🚀
 - 通过微信、支付宝一次性捐款 ❤
+
 
 |                                        微信                                        |                                       支付宝                                       |
 | :--------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------: |

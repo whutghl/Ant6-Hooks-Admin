@@ -10,7 +10,7 @@ import { createSvgIconsPlugin } from "vite-plugin-svg-icons";
 
 // @see: https://vitejs.dev/config/
 export default defineConfig((mode: ConfigEnv): UserConfig => {
-	const env = loadEnv(mode.mode, process.cwd());
+	const env = loadEnv(mode.mode, process.cwd(), "");
 	const viteEnv = wrapperEnv(env);
 
 	return {
@@ -29,7 +29,7 @@ export default defineConfig((mode: ConfigEnv): UserConfig => {
 					// 	"primary-color": "#1DA57A",
 					// },
 					javascriptEnabled: true,
-					additionalData: `@import "@/styles/var.less";`
+					additionalData: `@import "${resolve(__dirname, "src/styles/var.less")}";`
 				}
 			}
 		},

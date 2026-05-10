@@ -3,7 +3,7 @@ import { RouteObject } from "@/routers/interface";
 import Login from "@/views/login/index";
 
 // * 导入所有router
-const metaRouters = import.meta.globEager("./modules/*.tsx");
+const metaRouters = import.meta.glob("./modules/*.tsx", { eager: true });
 
 // * 处理路由
 export const routerArray: RouteObject[] = [];

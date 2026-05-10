@@ -2,7 +2,7 @@ import { legacy_createStore as createStore, combineReducers, Store, compose } fr
 import { persistStore, persistReducer } from "redux-persist";
 import { applyMiddleware } from "redux";
 import storage from "redux-persist/lib/storage";
-import reduxThunk from "redux-thunk";
+import { thunk } from "redux-thunk";
 import reduxPromise from "redux-promise";
 import global from "./modules/global/reducer";
 import menu from "./modules/menu/reducer";
@@ -30,7 +30,7 @@ const persistReducerConfig = persistReducer(persistConfig, reducer);
 const composeEnhancers = window.__REDUX_DEVTOOLS_EXTENSION_COMPOSE__ || compose;
 
 // 使用 redux 中间件
-const middleWares = applyMiddleware(reduxThunk, reduxPromise);
+const middleWares = applyMiddleware(thunk, reduxPromise);
 
 // 创建 store
 const store: Store = createStore(persistReducerConfig, composeEnhancers(middleWares));
