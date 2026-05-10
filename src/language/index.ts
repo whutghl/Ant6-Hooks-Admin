@@ -3,6 +3,15 @@ import enUsTrans from "./modules/en";
 import zhCnTrans from "./modules/zh";
 import { initReactI18next } from "react-i18next";
 
+// 扩展 i18n 类型声明
+declare module "i18next" {
+	interface CustomTypeOptions {
+		resources: {
+			translation: typeof zhCnTrans;
+		};
+	}
+}
+
 i18n.use(initReactI18next).init({
 	resources: {
 		en: {

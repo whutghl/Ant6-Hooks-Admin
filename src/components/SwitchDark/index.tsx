@@ -1,9 +1,14 @@
 import { Switch } from "antd";
 import { connect } from "react-redux";
 import { setThemeConfig } from "@/redux/modules/global/action";
+import { GlobalState } from "@/redux/interface";
 
-const SwitchDark = (props: any) => {
-	const { setThemeConfig, themeConfig } = props;
+interface SwitchDarkProps {
+	themeConfig: GlobalState["themeConfig"];
+	setThemeConfig: (config: GlobalState["themeConfig"]) => void;
+}
+
+const SwitchDark: React.FC<SwitchDarkProps> = ({ setThemeConfig, themeConfig }: SwitchDarkProps) => {
 	const onChange = (checked: boolean) => {
 		setThemeConfig({ ...themeConfig, isDark: checked });
 	};
@@ -19,6 +24,6 @@ const SwitchDark = (props: any) => {
 	);
 };
 
-const mapStateToProps = (state: any) => state.global;
+const mapStateToProps = (state: { global: GlobalState }) => ({ themeConfig: state.global.themeConfig });
 const mapDispatchToProps = { setThemeConfig };
 export default connect(mapStateToProps, mapDispatchToProps)(SwitchDark);

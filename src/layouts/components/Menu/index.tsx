@@ -51,7 +51,8 @@ const LayoutMenu = (props: any) => {
 	};
 
 	// 动态渲染 Icon 图标
-	const customIcons: { [key: string]: any } = Icons;
+	const customIcons: Record<string, any> = Icons;
+	// 等效 const customIcons: { [key: string]: any } = Icons;
 	const addIcon = (name: string) => {
 		return React.createElement(customIcons[name]);
 	};

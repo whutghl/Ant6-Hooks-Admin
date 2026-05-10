@@ -1,6 +1,6 @@
 import { AnyAction } from "redux";
 import { MenuState } from "@/redux/interface";
-import produce from "immer";
+import { produce } from "immer";
 import * as types from "@/redux/mutation-types";
 
 const menuState: MenuState = {

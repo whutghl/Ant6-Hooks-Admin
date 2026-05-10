@@ -1,7 +1,11 @@
 import { Spin } from "antd";
 import "./index.less";
 
-const Loading = ({ tip = "Loading" }: { tip?: string }) => {
+interface LoadingProps {
+	tip?: string;
+}
+
+const Loading: React.FC<LoadingProps> = ({ tip = "Loading" }) => {
 	return <Spin tip={tip} size="large" className="request-loading" />;
 };
 

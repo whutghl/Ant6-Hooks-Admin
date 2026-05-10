@@ -18,7 +18,7 @@ export const useEcharts = (options: echarts.EChartsCoreOption, data?: any) => {
 		if (data?.length !== 0) {
 			myChart?.current?.setOption(options);
 		}
-	}, [data]);
+	}, [data, options]);
 
 	useEffect(() => {
 		if (echartsRef?.current) {

@@ -6,7 +6,7 @@ let needLoadingRequestCount = 0;
 // * 显示loading
 export const showFullScreenLoading = () => {
 	if (needLoadingRequestCount === 0) {
-		let dom = document.createElement("div");
+		const dom = document.createElement("div");
 		dom.setAttribute("id", "loading");
 		document.body.appendChild(dom);
 		ReactDOM.createRoot(dom).render(<Loading />);
@@ -19,6 +19,9 @@ export const tryHideFullScreenLoading = () => {
 	if (needLoadingRequestCount <= 0) return;
 	needLoadingRequestCount--;
 	if (needLoadingRequestCount === 0) {
-		document.body.removeChild(document.getElementById("loading") as HTMLElement);
+		const loadingDom = document.getElementById("loading");
+		if (loadingDom) {
+			document.body.removeChild(loadingDom);
+		}
 	}
 };

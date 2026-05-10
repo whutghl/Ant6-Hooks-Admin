@@ -11,7 +11,7 @@ const useAuthButtons = () => {
 	const route = searchRoute(pathname, routerArray);
 
 	return {
-		BUTTONS: store.getState().auth.authButtons[route.meta!.key!] || {}
+		BUTTONS: store.getState().auth.authButtons[route.meta?.key ?? ""] || {}
 	};
 };
 
