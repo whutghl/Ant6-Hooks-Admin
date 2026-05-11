@@ -36,13 +36,16 @@ const Theme = (props: any) => {
 				onClose={() => {
 					setVisible(false);
 				}}
-				visible={visible}
+				open={visible}
+				size="default"
 				width={320}
 			>
 				{/* 全局主题 */}
 				<Divider className="divider">
-					<FireOutlined />
-					全局主题
+					<span>
+						<FireOutlined />
+						全局主题
+					</span>
 				</Divider>
 				<div className="theme-item">
 					<span>暗黑模式</span>
@@ -69,8 +72,10 @@ const Theme = (props: any) => {
 				<br />
 				{/* 界面设置 */}
 				<Divider className="divider">
-					<SettingOutlined />
-					界面设置
+					<span>
+						<SettingOutlined />
+						界面设置
+					</span>
 				</Divider>
 				<div className="theme-item">
 					<span>折叠菜单</span>
