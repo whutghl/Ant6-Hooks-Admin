@@ -2,7 +2,7 @@ import { useEcharts } from "@/hooks/useEcharts";
 import * as echarts from "echarts";
 
 const ColumnChart = () => {
-	let option: echarts.EChartsOption = {
+	const option: echarts.EChartsOption = {
 		tooltip: {
 			trigger: "axis",
 			axisPointer: {

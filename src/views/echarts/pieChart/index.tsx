@@ -2,7 +2,7 @@ import { useEcharts } from "@/hooks/useEcharts";
 import * as echarts from "echarts";
 
 const PieChart = () => {
-	let option: echarts.EChartsOption = {
+	const option: echarts.EChartsOption = {
 		tooltip: {
 			trigger: "item",
 			formatter: "{a} <br/>{b} : {c} ({d}%)"

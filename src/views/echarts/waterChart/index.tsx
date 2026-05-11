@@ -5,8 +5,8 @@ import "./index.less";
 
 const WaterChart = () => {
 	let value = 0.5;
-	let data = [value, value, value];
-	let option: echarts.EChartsCoreOption = {
+	const data = [value, value, value];
+	const option: echarts.EChartsCoreOption = {
 		title: [
 			{
 				text: "预约量",

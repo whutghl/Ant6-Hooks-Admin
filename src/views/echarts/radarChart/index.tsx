@@ -2,7 +2,7 @@ import { useEcharts } from "@/hooks/useEcharts";
 import * as echarts from "echarts";
 
 const RadarChart = () => {
-	let option: echarts.EChartsOption = {
+	const option: echarts.EChartsOption = {
 		title: {
 			text: "Basic Radar Chart",
 			textStyle: {

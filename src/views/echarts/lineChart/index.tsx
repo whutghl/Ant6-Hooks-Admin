@@ -2,7 +2,7 @@ import { useEcharts } from "@/hooks/useEcharts";
 import * as echarts from "echarts";
 
 const LineChart = () => {
-	let option: echarts.EChartsOption = {
+	const option: echarts.EChartsOption = {
 		title: {
 			text: "Stacked Area Chart",
 			textStyle: {
