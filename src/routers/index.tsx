@@ -6,12 +6,16 @@ import Login from "@/views/login/index";
 const metaRouters = import.meta.glob("./modules/*.tsx", { eager: true });
 
 // * 处理路由
-export const routerArray: RouteObject[] = [];
-Object.keys(metaRouters).forEach(item => {
-	Object.keys(metaRouters[item]).forEach((key: any) => {
-		routerArray.push(...metaRouters[item][key]);
-	});
-});
+// export const routerArray: RouteObject[] = [];
+// Object.values(metaRouters).forEach((module: any) => {
+// 	(Object.values(module) as RouteObject[][]).forEach(routes => {
+// 		routerArray.push(...routes);
+// 	});
+// });
+
+export const routerArray: RouteObject[] = Object.values(metaRouters).flatMap(module =>
+	Object.values(module as Record<string, RouteObject[]>).flat()
+);
 
 export const rootRouter: RouteObject[] = [
 	{
