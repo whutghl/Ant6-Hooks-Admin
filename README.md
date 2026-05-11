@@ -1,31 +1,27 @@
-# Ant-Hooks-Admin 🚀
+# Ant6-Hooks-Admin 🚀
 
 ### 介绍 📖
 
-🚀🚀🚀 Ant-Hooks-Admin，由原Hooks-Admin 项目[https://pro.spicyboy.cn] Fork，升级了Vite Ant-Design 本项目基于 React19、React-Router V7、React-Hooks、Redux、TypeScript、Vite2、Ant-Design 开源的一套后台管理框架。🚀
+🚀🚀🚀 Ant6-Hooks-Admin
+
+开源的一套后台管理框架
+
+技术栈 Vite8、React19、Ant-Design6、React-Router V7、React-Hooks、Redux、TypeScript
+
+由原 Hooks-Admin 项目[https://pro.spicyboy.cn] Fork 改动而来🚀
 
 ### 项目相关文档 📚
 
 - 项目更新日志：[CHANGELOG.md](./CHANGELOG.md)
 
-### Pro 付费版本 🔥
-
-- 有需要请加底部微信了解、购买
-- Link：https://pro.spicyboy.cn
-
-### 一、在线预览地址 👀
-
-- Link：https://hooks.spicyboy.cn
-
 ### 二、Git 仓库地址 (欢迎 Star⭐)
 
-- Gitee：https://gitee.com/HalseySpicy/Hooks-Admin
-- GitHub：https://github.com/HalseySpicy/Hooks-Admin
+- Gitee：https://gitee.com/whutghl/Ant6-Hooks-Admin
 
 ### 三、🔨🔨🔨 项目功能
 
-- 🚀 采用最新技术找开发：React18、React-Router v6、React-Hooks、TypeScript、Vite2
-- 🚀 采用 Vite2 作为项目开发、打包工具（配置了 Gzip 打包、跨域代理、打包预览工具…）
+- 🚀 采用最新技术找开发：React19、React-Router v7、React-Hooks、TypeScript、Vite8
+- 🚀 采用 Vite8 作为项目开发、打包工具（配置了 Gzip 打包、跨域代理、打包预览工具…）
 - 🚀 整个项目集成了 TypeScript （完全是为了想学习 🤣）
 - 🚀 使用 redux 做状态管理，集成 immer、react-redux、redux-persist 开发
 - 🚀 集成了两套状态管理，master 分支使用的是 redux || redux-toolkit 分支使用的是 redux-toolkit
@@ -42,9 +38,7 @@
 
 ```text
 # Gitee
-git clone https://gitee.com/HalseySpicy/Hooks-Admin.git
-# GitHub
-git clone https://github.com/HalseySpicy/Hooks-Admin.git
+git clone https://gitee.com/whutghl/Ant6-Hooks-Admin.git
 ```
 
 - **Install：**
@@ -176,24 +170,3 @@ Hooks-Admin
 
 - FastMock： https://www.fastmock.site/
 - EasyMock：https://mock.mengxuegu.com/
-
-### 九、微信交流群
-
-微信群已超过 200 人，需要加我好友，拉大家进群 🤪
-
-
-|                           微信二维码                           |
-| :------------------------------------------------------------: |
-| <img src="https://i.imgtg.com/2023/01/16/QRbJL.png" width=170> |
-
-### 十、捐赠 🍵
-
-如果你正在使用这个项目或者喜欢这个项目的，可以通过以下方式支持我：
-
-- Star、Fork、Watch 一键三连 🚀
-- 通过微信、支付宝一次性捐款 ❤
-
-
-|                                        微信                                        |                                       支付宝                                       |
-| :--------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------: |
-| <img src="https://i.imgtg.com/2023/01/16/QRzBX.png" alt="Alipay QRcode" width=170> | <img src="https://i.imgtg.com/2023/01/16/QRFZt.png" alt="Wechat QRcode" width=170> |
