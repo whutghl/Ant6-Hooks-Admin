@@ -17,6 +17,7 @@
 ### 二、Git 仓库地址 (欢迎 Star⭐)
 
 - Gitee：https://gitee.com/whutghl/Ant6-Hooks-Admin
+- Github: https://github.com/whutghl/Ant6-Hooks-Admin
 
 ### 三、🔨🔨🔨 项目功能
 
@@ -39,6 +40,9 @@
 ```text
 # Gitee
 git clone https://gitee.com/whutghl/Ant6-Hooks-Admin.git
+
+# Github
+git clone https://github.com/whutghl/Ant6-Hooks-Admin.git
 ```
 
 - **Install：**
